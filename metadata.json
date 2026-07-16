@@ -1,0 +1,6 @@
+{
+  "name": "Neutro",
+  "description": "An interactive, animated AI chatbot representing Neutro (the neutron subatomic particle) to help Class 9 NCERT students master atomic structure.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
